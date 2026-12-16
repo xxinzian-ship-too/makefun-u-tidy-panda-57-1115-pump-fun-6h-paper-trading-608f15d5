@@ -348,3 +348,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Revision 2026-12-16: reviewed liquidity-momentum entry, sizing and exit rules before submit.
